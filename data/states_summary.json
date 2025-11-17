@@ -1,0 +1,27 @@
+[
+    {
+      "stateCode": "CA",
+      "name": "California",
+      "violentCrimeRate": 440.5,
+      "propertyCrimeRate": 2320.1,
+      "overallCrimeRate": 2760.6,
+      "safeScore": 35
+    },
+    {
+      "stateCode": "TX",
+      "name": "Texas",
+      "violentCrimeRate": 410.2,
+      "propertyCrimeRate": 2450.3,
+      "overallCrimeRate": 2860.5,
+      "safeScore": 40
+    },
+    {
+      "stateCode": "NY",
+      "name": "New York",
+      "violentCrimeRate": 380.1,
+      "propertyCrimeRate": 1900.4,
+      "overallCrimeRate": 2280.5,
+      "safeScore": 55
+    }
+  ]
+  

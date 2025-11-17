@@ -1,0 +1,18 @@
+{
+    "stateCode": "CA",
+    "year": 2022,
+    "crimeTypes": [
+      { "type": "Assault", "ratePer100k": 250.3 },
+      { "type": "Robbery", "ratePer100k": 120.7 },
+      { "type": "Burglary", "ratePer100k": 400.5 },
+      { "type": "Motor Vehicle Theft", "ratePer100k": 380.2 }
+    ],
+    "timeSeries": [
+      { "year": 2018, "violentCrimeRate": 420.1, "propertyCrimeRate": 2300.2 },
+      { "year": 2019, "violentCrimeRate": 430.0, "propertyCrimeRate": 2280.3 },
+      { "year": 2020, "violentCrimeRate": 435.5, "propertyCrimeRate": 2310.4 },
+      { "year": 2021, "violentCrimeRate": 438.2, "propertyCrimeRate": 2335.6 },
+      { "year": 2022, "violentCrimeRate": 440.5, "propertyCrimeRate": 2320.1 }
+    ]
+  }
+  
